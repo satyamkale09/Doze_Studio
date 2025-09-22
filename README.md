@@ -2,5 +2,5 @@
 Scrolling Canvas Frontend Project using Html, TailwindCSS, Javascript and GSAP
 
 
-https://github.com/user-attachments/assets/4be1b949-1b1e-4755-8a6f-35e72e9b7ac5
+https://github.com/user-attachments/assets/5d0876aa-8695-4446-90df-21427851a507
 
