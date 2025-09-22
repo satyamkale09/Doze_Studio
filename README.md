@@ -1,2 +1,2 @@
 # Doze-Studio
-Frontend Project using Html, TailwindCSS and JS
+Scrolling Canvas Frontend Project using Html, TailwindCSS, Javascript and GSAP
